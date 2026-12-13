@@ -89,3 +89,9 @@ function updateCountdown() {
   window.setTimeout(updateCountdown, 1000 - (Date.now() % 1000));
 }
 updateCountdown();
+
+// Keep links to the timetable and FAQs clear of the sticky timer at any zoom.
+const deadlineBanner = document.querySelector(".deadline");
+new ResizeObserver(() => {
+  document.documentElement.style.setProperty("--deadline-height", deadlineBanner.offsetHeight + "px");
+}).observe(deadlineBanner);
