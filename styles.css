@@ -88,3 +88,4 @@ html { scroll-padding-top: calc(var(--deadline-height, 80px) + 10px); }
   .clock b { font-size: clamp(21px, 4vw, 27px); }
   .clock span { font-size: 11px; }
 }
+a[data-register] { text-decoration: none; } a[data-register][aria-disabled="true"] { cursor: default; }
