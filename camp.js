@@ -43,8 +43,8 @@ function updateCountdown() {
 }
 updateCountdown();
 
-// Keep links to the timetable and FAQs clear of the sticky timer at any zoom.
-const deadlineBanner = document.querySelector(".deadline");
+// Keep links to the timetable and FAQs clear of the sticky header at any zoom.
+const siteHeader = document.querySelector(".top");
 new ResizeObserver(() => {
-  document.documentElement.style.setProperty("--deadline-height", deadlineBanner.offsetHeight + "px");
-}).observe(deadlineBanner);
+  document.documentElement.style.setProperty("--header-height", siteHeader.offsetHeight + "px");
+}).observe(siteHeader);
